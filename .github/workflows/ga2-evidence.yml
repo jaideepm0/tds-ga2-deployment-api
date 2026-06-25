@@ -25,6 +25,7 @@ jobs:
           provenance: true
           secrets: |
             ga2-c616f4a7=redacted-build-secret
+          # Dockerfile consumes this BuildKit secret as id=ga2-c616f4a7.
 
   compose-47bb7b08:
     name: compose-47bb7b08 chaos drill
